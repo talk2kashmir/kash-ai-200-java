@@ -19,7 +19,7 @@ public class AIController {
 
 	@GetMapping(path = "/health")
 	public String version() {
-		return "version docker1";
+		return "version docker2";
 	}
 
 	@GetMapping(path = "/create-vector-embeddings/{text}")
